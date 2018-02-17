@@ -10,3 +10,5 @@ All planets are loaded on startup, as their locations will be needed passively f
 World data is loaded lazily, so it won't be loaded by Bukkit until a player has attempted to spawn in.
 ### Hangars & Ships
 When a planet's world is loaded, all Hangar and ship data is loaded. As well as being loaded into the cache, schematics are also pasted in the world at this time.
+### Squads
+All squads are loaded into memory, along with every member's UUID. The members: List<SRPlayer> is loaded lazily, loading every non-cached player into memory. 
