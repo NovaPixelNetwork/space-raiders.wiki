@@ -13,6 +13,9 @@ ship.setHullData(hullData.hull, hullData) //Set the updated data
 
 ## Building a schematic
 A schematic is built by combining the set Engine and Hull, and using the offsets defined as vectors in each class. Process for one engine:
+```
 Hull engineOne vector: 5, 0, 2 (+5 blocks x, +2 z)
 Engine hullLink vector: -3, 0, 0 (-3 blocks x)
+```
+
 The engine's offset location is set to the hull's first engine offset position.
