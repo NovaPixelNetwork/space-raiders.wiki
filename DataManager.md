@@ -1,4 +1,3 @@
-# DataManager
 The DataManager object is used to get entities, like SRPlayers or a Squad. It should also be used to create new data objects, such as hangars and ships. When defining a new entity, a #from() function should be defined which corresponds to the DataManager function.
 
 ## Special Data Caching Cases
