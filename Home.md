@@ -4,7 +4,7 @@
 
 ## Entity
 ### [Ship](https://github.com/NovaPixelNetwork/space-raiders/wiki/Ship)
-### SRPlayer
+### - _[Ship States](https://github.com/NovaPixelNetwork/space-raiders/wiki/Ship-States)_
 ### Planet
 ### Hangar
 ### Squad
