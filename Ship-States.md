@@ -24,3 +24,8 @@ Returns the current location in space.
 ### **`fun getDriver(): SRPlayer?`**
 Returns the player currently controlling the ship, if any.
 
+# PlanetState
+The state when a ship is visiting another planet. Will also contain resource collection data in the future.
+
+### **`fun getPlanet(): Planet!`**
+Returns the current planet
